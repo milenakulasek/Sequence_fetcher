@@ -100,7 +100,7 @@ TRANSLATIONS = {
         "preview_mrna": "Podgląd sekwencji mRNA",
         "preview_protein": "Podgląd sekwencji białkowych",
         "no_matches": "Nie znaleziono dopasowanych rekordów genu dla podanego zapytania.",
-        "caption": "Źródło danych: NCBI Entrez E-utilities. Sekwencje genomowe są wycinane na podstawie lokalizacji genu w rekordzie Gene, sekwencje promotora są przybliżonym upstream region względem orientacji genu, sekwencje mRNA pochodzą z powiązanych rekordów RefSeq RNA, a sekwencje białkowe z rekordów powiązanych z genem.",
+        "caption": "Źródło danych: NCBI Entrez E-utilities. Sekwencje genomowe są uzyskiwane na podstawie lokalizacji genu w rekordzie Gene, sekwencje promotora są regionem powyżej orientacji genu, sekwencje mRNA pochodzą z powiązanych rekordów RefSeq RNA, a sekwencje białkowe z rekordów powiązanych z genem.",
     },
     "en": {
         "hero_title": "Sequence Fetcher",
